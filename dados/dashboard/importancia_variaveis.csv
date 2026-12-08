@@ -1,0 +1,11 @@
+variavel,grupo,importancia
+Peso,Peso e altura,0.3472
+Altura,Peso e altura,0.1123
+Idade,Perfil,0.1063
+Sexo,Perfil,0.064
+Consumo de verduras,Hábito,0.0453
+Consumo de álcool,Hábito,0.0422
+Lanches entre refeições,Hábito,0.041
+Refeições por dia,Hábito,0.0406
+Histórico familiar de sobrepeso,Perfil,0.0367
+Atividade física,Hábito,0.035

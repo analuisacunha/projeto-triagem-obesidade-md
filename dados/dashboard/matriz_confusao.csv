@@ -1,0 +1,50 @@
+faixa_real,faixa_prevista,programa_real,programa_previsto,pessoas,acerto_faixa,acerto_programa
+1 Baixo peso,1 Baixo peso,1 Recuperação nutricional,1 Recuperação nutricional,77,1,1
+1 Baixo peso,2 Peso normal,1 Recuperação nutricional,2 Manutenção,5,0,0
+1 Baixo peso,3 Sobrepeso I,1 Recuperação nutricional,3 Prevenção,0,0,0
+1 Baixo peso,4 Sobrepeso II,1 Recuperação nutricional,3 Prevenção,0,0,0
+1 Baixo peso,5 Obesidade I,1 Recuperação nutricional,4 Acompanhamento clínico,0,0,0
+1 Baixo peso,6 Obesidade II,1 Recuperação nutricional,4 Acompanhamento clínico,0,0,0
+1 Baixo peso,7 Obesidade III,1 Recuperação nutricional,4 Acompanhamento clínico,0,0,0
+2 Peso normal,1 Baixo peso,2 Manutenção,1 Recuperação nutricional,0,0,0
+2 Peso normal,2 Peso normal,2 Manutenção,2 Manutenção,78,1,1
+2 Peso normal,3 Sobrepeso I,2 Manutenção,3 Prevenção,8,0,0
+2 Peso normal,4 Sobrepeso II,2 Manutenção,3 Prevenção,0,0,0
+2 Peso normal,5 Obesidade I,2 Manutenção,4 Acompanhamento clínico,0,0,0
+2 Peso normal,6 Obesidade II,2 Manutenção,4 Acompanhamento clínico,0,0,0
+2 Peso normal,7 Obesidade III,2 Manutenção,4 Acompanhamento clínico,0,0,0
+3 Sobrepeso I,1 Baixo peso,3 Prevenção,1 Recuperação nutricional,0,0,0
+3 Sobrepeso I,2 Peso normal,3 Prevenção,2 Manutenção,9,0,0
+3 Sobrepeso I,3 Sobrepeso I,3 Prevenção,3 Prevenção,78,1,1
+3 Sobrepeso I,4 Sobrepeso II,3 Prevenção,3 Prevenção,0,0,1
+3 Sobrepeso I,5 Obesidade I,3 Prevenção,4 Acompanhamento clínico,0,0,0
+3 Sobrepeso I,6 Obesidade II,3 Prevenção,4 Acompanhamento clínico,0,0,0
+3 Sobrepeso I,7 Obesidade III,3 Prevenção,4 Acompanhamento clínico,0,0,0
+4 Sobrepeso II,1 Baixo peso,3 Prevenção,1 Recuperação nutricional,0,0,0
+4 Sobrepeso II,2 Peso normal,3 Prevenção,2 Manutenção,3,0,0
+4 Sobrepeso II,3 Sobrepeso I,3 Prevenção,3 Prevenção,2,0,1
+4 Sobrepeso II,4 Sobrepeso II,3 Prevenção,3 Prevenção,81,1,1
+4 Sobrepeso II,5 Obesidade I,3 Prevenção,4 Acompanhamento clínico,1,0,0
+4 Sobrepeso II,6 Obesidade II,3 Prevenção,4 Acompanhamento clínico,0,0,0
+4 Sobrepeso II,7 Obesidade III,3 Prevenção,4 Acompanhamento clínico,0,0,0
+5 Obesidade I,1 Baixo peso,4 Acompanhamento clínico,1 Recuperação nutricional,0,0,0
+5 Obesidade I,2 Peso normal,4 Acompanhamento clínico,2 Manutenção,0,0,0
+5 Obesidade I,3 Sobrepeso I,4 Acompanhamento clínico,3 Prevenção,0,0,0
+5 Obesidade I,4 Sobrepeso II,4 Acompanhamento clínico,3 Prevenção,2,0,0
+5 Obesidade I,5 Obesidade I,4 Acompanhamento clínico,4 Acompanhamento clínico,104,1,1
+5 Obesidade I,6 Obesidade II,4 Acompanhamento clínico,4 Acompanhamento clínico,0,0,1
+5 Obesidade I,7 Obesidade III,4 Acompanhamento clínico,4 Acompanhamento clínico,0,0,1
+6 Obesidade II,1 Baixo peso,4 Acompanhamento clínico,1 Recuperação nutricional,0,0,0
+6 Obesidade II,2 Peso normal,4 Acompanhamento clínico,2 Manutenção,0,0,0
+6 Obesidade II,3 Sobrepeso I,4 Acompanhamento clínico,3 Prevenção,0,0,0
+6 Obesidade II,4 Sobrepeso II,4 Acompanhamento clínico,3 Prevenção,0,0,0
+6 Obesidade II,5 Obesidade I,4 Acompanhamento clínico,4 Acompanhamento clínico,1,0,1
+6 Obesidade II,6 Obesidade II,4 Acompanhamento clínico,4 Acompanhamento clínico,87,1,1
+6 Obesidade II,7 Obesidade III,4 Acompanhamento clínico,4 Acompanhamento clínico,1,0,1
+7 Obesidade III,1 Baixo peso,4 Acompanhamento clínico,1 Recuperação nutricional,0,0,0
+7 Obesidade III,2 Peso normal,4 Acompanhamento clínico,2 Manutenção,0,0,0
+7 Obesidade III,3 Sobrepeso I,4 Acompanhamento clínico,3 Prevenção,0,0,0
+7 Obesidade III,4 Sobrepeso II,4 Acompanhamento clínico,3 Prevenção,0,0,0
+7 Obesidade III,5 Obesidade I,4 Acompanhamento clínico,4 Acompanhamento clínico,0,0,1
+7 Obesidade III,6 Obesidade II,4 Acompanhamento clínico,4 Acompanhamento clínico,1,0,1
+7 Obesidade III,7 Obesidade III,4 Acompanhamento clínico,4 Acompanhamento clínico,96,1,1
