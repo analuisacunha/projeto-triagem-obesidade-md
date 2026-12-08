@@ -109,7 +109,7 @@ projeto-triagem-obesidade-md/
 Requer Python 3 e Jupyter Notebook (ou Google Colab).
 
 ```bash
-git clone https://github.com/Ana-3105-Pessoal/projeto-triagem-obesidade-md.git
+git clone https://github.com/analuisacunha/projeto-triagem-obesidade-md.git
 cd projeto-triagem-obesidade-md
 pip install -r requirements.txt
 jupyter notebook analise_obesidade.ipynb
